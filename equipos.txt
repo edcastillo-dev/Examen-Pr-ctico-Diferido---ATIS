@@ -1,0 +1,7 @@
+1,Lapto Lenovi,LAPTOP,true
+2,Lapto HP,LAPTOP,false
+3,Lapto DELL,LAPTOP,true
+4,Proyector Sony,PROYECTOR,false
+5,Impresora HP,IMPRESORA,false
+6,Impresora DELL,IMPRESORA,true
+7,Proyector HP,PROYECTOR,true
